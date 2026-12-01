@@ -28,3 +28,10 @@ I am learning Data Analytics step by step through practical exercises and projec
 To develop practical data analytics skills and build real-world projects.
 
 *Learning every day. Improving step by step!*
+### Day 1 – Employee Data Practice
+- Created an Employee Data table
+- Practiced Excel Table creation using Ctrl + T
+- Renamed the worksheet
+- Practiced sorting salary data
+- Applied filters based on age and salary
+
