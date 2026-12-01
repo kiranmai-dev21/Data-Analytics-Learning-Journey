@@ -26,6 +26,16 @@ I am learning Data Analytics step by step through practical exercises and projec
 
 ## Goal
 To develop practical data analytics skills and build real-world projects.
+## Project 3: Employee Data Management – Excel
+
+- Created and organized employee details using Excel.
+- Converted data into Excel Tables using Ctrl + T.
+- Applied borders and formatting.
+- Practiced sorting and filtering employee records.
+- Created and renamed multiple worksheets.
+- Practiced moving worksheets.
+
+**File:** Employee_Data_Management.xlsx
 
 *Learning every day. Improving step by step!*
 ### Day 1 – Employee Data Practice
